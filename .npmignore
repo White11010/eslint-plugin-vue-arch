@@ -1,0 +1,19 @@
+# Source and tests (only the built dist/ is published)
+src/
+tests/
+test-app/
+
+# Tooling and configs
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+eslint.config.js
+PLAN.md
+
+# TypeScript sources anywhere outside dist/
+*.ts
+!dist/**/*.d.ts
+
+# Misc
+*.tsbuildinfo
+.vscode/

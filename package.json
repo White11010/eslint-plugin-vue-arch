@@ -1,0 +1,62 @@
+{
+  "name": "eslint-plugin-vue-arch",
+  "version": "0.1.0",
+  "description": "ESLint plugin enforcing architectural best practices in Vue 3 / TypeScript projects.",
+  "author": "Vladislav Beliavski <beliavski26@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/White11010/eslint-plugin-vue-arch.git"
+  },
+  "bugs": { "url": "https://github.com/White11010/eslint-plugin-vue-arch/issues" },
+  "homepage": "https://github.com/White11010/eslint-plugin-vue-arch#readme",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest",
+    "lint": "eslint .",
+    "prepublishOnly": "npm test -- --run && npm run build"
+  },
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "eslint-plugin",
+    "vue",
+    "vue3",
+    "typescript",
+    "architecture"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "eslint": ">=8.57.0"
+  },
+  "dependencies": {
+    "@typescript-eslint/utils": "^8.60.1"
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "^8.60.1",
+    "@typescript-eslint/rule-tester": "^8.60.1",
+    "eslint": "^10.4.1",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8",
+    "vue-eslint-parser": "^10.4.1"
+  }
+}
