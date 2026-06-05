@@ -1,13 +1,15 @@
 {
   "name": "eslint-plugin-vue-arch",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "ESLint plugin enforcing architectural best practices in Vue 3 / TypeScript projects.",
   "author": "Vladislav Beliavski <beliavski26@gmail.com>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/White11010/eslint-plugin-vue-arch.git"
   },
-  "bugs": { "url": "https://github.com/White11010/eslint-plugin-vue-arch/issues" },
+  "bugs": {
+    "url": "https://github.com/White11010/eslint-plugin-vue-arch/issues"
+  },
   "homepage": "https://github.com/White11010/eslint-plugin-vue-arch#readme",
   "type": "module",
   "main": "dist/index.js",
